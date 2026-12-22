@@ -16,7 +16,7 @@ console.log(chalk.hex("#00c2ff")(`
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠁⠀⠁⠀⠀⠀⠀⠀⠀⠀
 `));
 console.log(chalk.hex("#00c2ff")("Baileys MarvelTzy a Baileys-based WhatsApp Web library\n"));
-console.log(chalk.gray("Stay updated with the latest Baileys MarvelTzy V4.0.0.0:"));
+console.log(chalk.gray("Stay updated with the latest Baileys MarvelTzy V4.0.0.:"));
 console.log(chalk.cyan("https://github.com/FenossMods/Baileys\n"));
 export * from '../WAProto/index.js';
 export * from './Utils/index.js';
